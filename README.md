@@ -7,7 +7,7 @@ I design and build interfaces where the detail is the product: real-time 3D, inf
 
 Two convictions run through my work. An interface should survive close inspection. Software that acts for you should show its work and let you take it back.
 
-At Flexport, alongside my sales role, I was picked to lead workflow automation for the sales team. That became **Scout**, an internal tool now used by Flexport sales teams in more than 30 countries. Before that, I founded two small software companies while studying at UNC.
+At Flexport, alongside my sales role, I was picked to lead the frontend dev for a workflow automation tool deployed to the sales team. That became **Scout**, an internal tool now used by Flexport sales teams in dozens of countries. Before that, I founded two small software companies while studying at UNC.
 
 <br/>
 
