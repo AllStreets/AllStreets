@@ -55,11 +55,11 @@ At Flexport, alongside my sales role, I was picked to lead the frontend dev for 
 <sub><a href="https://github.com/AllStreets/teardown">Code&nbsp;↗</a>&emsp;<code>TypeScript</code> <code>Rust</code> <code>React</code></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AllStreets/ONEXUS"><img src="assets/onexus.webp" width="100%" alt="ONEXUS in one take: a request to refactor the kernel runtime is typed and sent, Cortex routes it to Council and the whole window warms from calm teal to deliberating red, Council asks to write nexus/kernel/cortex.py, Allow once clears the request, and a thumbs-up lifts the trust rail"/></a>
-<h3><a href="https://github.com/AllStreets/ONEXUS">ONEXUS</a></h3>
-<em>AI agents you can watch think.</em>
-<p>A local-first runtime for AI agents. Every tool call is checked against the manifest the agent declared and written to a hash-chained ledger, and I attacked it myself in three published red-team rounds; the last put launched agents in a locked-down container behind an egress proxy. The 53 agents in its store install that way, with none of your files and only the hosts you approve. Its public catalog, <a href="https://onexus-agents.vercel.app">ONEXUS Agents</a>, ranks more than 5,000 open-source agents and says how each one was verified.</p>
-<sub><a href="https://github.com/AllStreets/ONEXUS/blob/main/docs/REDTEAM-AEGIS.md">Red-team&nbsp;↗</a>&emsp;<a href="https://github.com/AllStreets/ONEXUS">Code&nbsp;↗</a>&emsp;<a href="https://onexus-agents.vercel.app">Catalog&nbsp;↗</a></sub>
+<a href="https://github.com/AllStreets/palimpsest"><picture><source srcset="assets/palimpsest.avif" type="image/avif"><img src="assets/palimpsest.webp" width="100%" alt="The whole Palimpsest window: a crane frames a new floor on top of the harbor-ledger tower, the guild's searchlights flood it white while the work is inspected, the frame cures into a finished floor, and the camera pulls back over the city at dusk until every repo's tower, the exchange, the firms and the Institute for Machine Judgment stand named, harbor-ledger now at 116 floors"/></picture></a>
+<h3><a href="https://github.com/AllStreets/palimpsest">Palimpsest</a></h3>
+<em>A city of AI firms that works on my repos.</em>
+<p>A Mac app that turns each of my GitHub repos into a tower in a living city. Firms of AI agents bid on its issues, the winner works in a sandbox, an inspector reviews the change, and every merge adds a floor. In one week it merged 78 changes across my repos, 45 of them while I was away. At night it trains its own models on the work that passed, breeds and races them on sealed exams, and aims to move the city off the cloud onto models it grew itself.</p>
+<sub><a href="https://github.com/AllStreets/palimpsest">Code&nbsp;↗</a>&emsp;<code>TypeScript</code> <code>Tauri</code> <code>three.js</code> <code>MLX</code></sub>
 </td>
 </tr>
 </table>
@@ -99,7 +99,7 @@ An offline survival console for when the grid goes down: a local AI advisor, fie
 
 ### Agent safety
 
-Under the interfaces, most of my work asks one question: how does an AI agent earn permission to act, and how do you stop one that shouldn't? [ONEXUS](https://github.com/AllStreets/ONEXUS), above, is my answer for a single machine, and its [red-team](https://github.com/AllStreets/ONEXUS/blob/main/docs/REDTEAM-AEGIS.md) says plainly what it still doesn't protect. I started measuring how agents treat each other with [SMADP](https://allstreets.github.io/SMADP/), which estimated the risk of every pair from their documentation. Estimates scale, but nobody can check one, so I built [Crucible](https://crucible-weld.vercel.app) to run real agents against each other and publish what they actually did, down to every run.
+Under the interfaces, most of my work asks one question: how does an AI agent earn permission to act, and how do you stop one that shouldn't? [ONEXUS](https://github.com/AllStreets/ONEXUS) is my answer for a single machine, and its [red-team](https://github.com/AllStreets/ONEXUS/blob/main/docs/REDTEAM-AEGIS.md) says plainly what it still doesn't protect. I started measuring how agents treat each other with [SMADP](https://allstreets.github.io/SMADP/), which estimated the risk of every pair from their documentation. Estimates scale, but nobody can check one, so I built [Crucible](https://crucible-weld.vercel.app) to run real agents against each other and publish what they actually did, down to every run.
 
 <br/>
 
